@@ -1,0 +1,240 @@
+
+/* ---------  WEB STYLE TEMPLATE    ------*/
+
+
+* {
+  margin : 0 ;
+  padding : 0 ;
+  font-size: 15pt;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+
+  /* ----          STYLING FOR DAY/NIGHT MODE             -----
+.day {
+   position : absolute ;
+   width : 70px;
+   height: 70px ;
+   border : solid 2px orange ;
+   background-image : url('images/sun.jpg') ;
+   background-size : contain ;
+   border-radius : 35px ;
+   top : 9% ;
+   right : 3% ;
+   animation : go 1s ease-out  ;
+   float: right;
+}
+
+.night {
+   position : absolute ;
+   width : 70px;
+   height: 70px ;
+   border : solid 2px black ;
+   background-image : url('images/moon.jpg') ;
+   background-size : contain ;
+   border-radius : 35px ;
+   top : 9% ;
+   right : 3% ;
+   animation : go 1s ease-out   ;
+   float: auto;
+} */
+
+
+
+
+
+/*   ----          STYLING OF ELEMENTS             ----- */
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: .7rem;
+  gap: 1.2rem;
+  background-color: #dddddd;
+  font-weight: bold;
+}
+
+header img {
+  width : 90px ;
+  height : 90px ;
+  border-radius : 50% ;
+  justify-self: center;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, .4);
+}
+
+header span{
+  font-size: 1.5rem;
+  font-size: 900;
+}
+
+
+
+/* ---------     STYLING OF APP ELEMENTS        --------   */
+
+main {
+  margin-top: 2rem;
+  width: 100%;
+}
+
+.quotes-container {
+  width: 400px;
+  max-width: 500px;
+  margin : auto ;
+  padding: 1rem ;
+  border: none;
+  outline: none;
+  border-radius: 2rem;
+  box-shadow: 2px 2px 15px rgba(0, 0, 0, .5);
+  text-align: center;
+}
+
+.quotes-container h3 {
+  padding: 1px;
+  font-size: 1.7rem;
+  margin-bottom: .3rem;
+  color: blue;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.quotes-container hr {
+  margin-bottom: 1.3rem;
+}
+
+.quotes-container span {
+  display: block;
+  text-align: justify;
+  font-size: 1.3rem;
+  font-weight: bold;
+  padding: .6rem;
+  margin-bottom: 1.2rem;
+  min-height: 150px;
+  max-height: 200px;
+  overflow-y: scroll;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.quotes-container span::-webkit-scrollbar {
+  display: none;
+}
+
+
+.confirmation-message {
+  font-size: .9rem;
+  color: green;
+  margin-bottom: .5rem;
+  text-align: center;
+}
+
+.container-btn {
+  margin: .3rem;
+  padding: .5rem;
+  border-radius: 2rem;
+  border: none;
+  outline: none;
+  color: white;
+  cursor: pointer;
+  box-shadow: 1px 1px 2px rgba(0, 0, 0, .6);
+}
+
+.get-quote-btn {
+  background-color: brown;
+}
+.get-quote-btn:hover {
+  background-color: #880707;
+}
+
+.copy-btn {
+  background-color: green;
+}
+.copy-btn:hover {
+  background-color: #007000;
+}
+
+
+
+/*   ----          STYLING OF CLASSES             ----- */
+
+footer {
+  background : #dddddd ;
+  border-radius : 3px ;
+  margin : 0 ;
+  padding : 3px ;
+  text-align: center;
+  color : black ;
+  font-size: 1.9rem;
+  position :absolute ;
+  right: 0 ;
+  bottom : 0 ;
+  width: 100% ;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer p {
+  margin: .7rem 0;
+  font-size: x-large;
+  cursor: pointer;
+  user-select: none;
+}
+footer p:hover {
+  color: #800000;
+  text-shadow: 2px 2px 4px rgba(255, 255, 255, .7);
+  font-weight: bold;
+}
+
+.footerlink {
+  text-decoration: none;
+  text-transform: capitalize;
+  color: black;
+  padding: .4rem;
+  border-radius: 1rem;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.footerlink:hover {
+  background-color: #cccccc;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.footerbutton {
+  padding: 0 ;
+  background: transparent;
+  border: none;
+  margin: 1% 1%;
+
+}
+.footerbutton img {
+  width : 40px ;
+  height: 40px ;
+  border-radius: 1em;
+}
+
+
+
+
+
+/* ----  MEDIA QUERIES FOR SMALL DEVICES    ------   */
+
+@media (max-width: 768px) {
+  
+  footer {
+    display: block;
+    text-align: center;
+  }
+
+  footer a.footerlink {
+    display: inline-block;
+    text-align: center;
+    color: #800000;
+    text-align: center;
+    font-size: 1.2rem;
+  }
+}
